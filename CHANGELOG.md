@@ -4,3 +4,4 @@
 - 2025-04-04: fix royalty calculation
 - 2025-04-04: optimize tokenURI loop
 - 2025-04-05: configure hardhat network
+- 2025-04-05: add pinata upload helper
