@@ -7,3 +7,4 @@
 - 2025-04-05: add pinata upload helper
 - 2025-04-06: fix royalty calculation
 - 2025-04-06: add initial project scaffold
+- 2025-04-06: improve error handling in deploy script
