@@ -9,3 +9,4 @@
 - 2025-04-06: add initial project scaffold
 - 2025-04-06: improve error handling in deploy script
 - 2025-04-08: add frontend skeleton
+- 2025-04-08: update contract compiler
