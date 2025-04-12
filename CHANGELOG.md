@@ -10,3 +10,4 @@
 - 2025-04-06: improve error handling in deploy script
 - 2025-04-08: add frontend skeleton
 - 2025-04-08: update contract compiler
+- 2025-04-12: add security notes
