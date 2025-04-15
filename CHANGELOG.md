@@ -11,3 +11,4 @@
 - 2025-04-08: add frontend skeleton
 - 2025-04-08: update contract compiler
 - 2025-04-12: add security notes
+- 2025-04-15: add pinata upload helper
